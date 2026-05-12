@@ -1,0 +1,144 @@
+.footer {
+  background-color: var(--primary-green);
+  color: var(--white);
+  padding: 80px 0 30px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 5%;
+}
+
+.top {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1.5fr;
+  gap: 60px;
+  margin-bottom: 60px;
+}
+
+.brand .logo {
+  color: var(--accent-gold);
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.tagline {
+  font-weight: 500;
+  margin-bottom: 20px;
+  opacity: 0.9;
+}
+
+.quote {
+  font-style: italic;
+  font-size: 0.9rem;
+  color: var(--accent-gold-light);
+  line-height: 1.6;
+  max-width: 300px;
+}
+
+.title {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+  color: var(--white);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.list a {
+  opacity: 0.7;
+  font-size: 0.95rem;
+}
+
+.list a:hover {
+  opacity: 1;
+  color: var(--accent-gold);
+  padding-left: 5px;
+}
+
+.socials {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.socialIcon {
+  width: 40px;
+  height: 40px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+}
+
+.socialIcon:hover {
+  background-color: var(--accent-gold);
+  color: var(--primary-green);
+  transform: translateY(-3px);
+}
+
+.emailLink {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  opacity: 0.8;
+  font-size: 0.95rem;
+}
+
+.emailLink:hover {
+  opacity: 1;
+  color: var(--accent-gold);
+}
+
+.bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+  opacity: 0.6;
+}
+
+@media (max-width: 992px) {
+  .top {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 60px 0 30px;
+  }
+
+  .top {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .brand .quote {
+    margin: 0 auto;
+  }
+
+  .socials {
+    justify-content: center;
+  }
+
+  .emailLink {
+    justify-content: center;
+  }
+
+  .bottom {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+}

@@ -1,0 +1,84 @@
+.whyMe {
+  padding: var(--section-padding);
+  background-color: var(--white);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.sectionTitle {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+}
+
+.pointCard {
+  display: flex;
+  gap: 20px;
+  padding: 30px;
+  background-color: var(--bg-beige);
+  border-radius: var(--border-radius-md);
+  transition: all 0.3s ease;
+}
+
+.pointCard:hover {
+  background-color: var(--white);
+  box-shadow: var(--shadow-md);
+  transform: scale(1.02);
+}
+
+.iconWrapper {
+  flex-shrink: 0;
+  width: 60px;
+  height: 60px;
+  background-color: var(--white);
+  color: var(--accent-gold);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: var(--shadow-sm);
+  transition: all 0.3s ease;
+}
+
+.pointCard:hover .iconWrapper {
+  background-color: var(--accent-gold);
+  color: var(--white);
+}
+
+.pointTitle {
+  font-size: 1.25rem;
+  margin-bottom: 10px;
+  color: var(--primary-green);
+}
+
+.pointDesc {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .whyMe {
+    padding: var(--section-padding-mobile);
+  }
+  
+  .sectionTitle {
+    font-size: 2rem;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pointCard {
+    padding: 20px;
+  }
+}
